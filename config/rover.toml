@@ -32,7 +32,7 @@ lado_maximo = 1.2                # m
 [control]
 dt = 0.1                         # s
 velocidad = 0.25                 # m/s de avance
-anticipacion = 0.30              # m, distancia de la persecución pura
+anticipacion = 0.18              # m, distancia de la persecución pura; con 0.30 atajaba las esquinas
 tolerancia_llegada = 0.10        # m, según la pose que usa el controlador
 radio_exito = 0.20               # m, según la pose verdadera
 tiempo_maximo = 90.0             # s por objetivo
