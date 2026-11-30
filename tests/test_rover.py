@@ -152,6 +152,13 @@ class EpisodioPruebas(unittest.TestCase):
         self.assertFalse(resultado["choque"])
         self.assertGreater(resultado["mapas"]["verdad"]["f1"], 0.8)
 
+    def test_con_pose_real_no_choca_en_ninguna_semilla_de_desarrollo(self) -> None:
+        """Regresión: al atajar las esquinas, la cota superior chocaba incluso sin error de localización."""
+        for semilla in semillas(CONFIG):
+            resultado = episodio.ejecutar(semilla, "verdad", CONFIG)
+            self.assertFalse(resultado["choque"], semilla)
+            self.assertEqual(resultado["tasa_exito"], 1.0, semilla)
+
     def test_entradas_invalidas(self) -> None:
         """Fuente desconocida, demasiados episodios y semillas separadas."""
         with self.assertRaises(ValueError):

@@ -7,7 +7,8 @@ import numpy as np
 from .modelo import normalizar
 
 VECINOS = [(f, c, float(np.hypot(f, c))) for f in (-1, 0, 1) for c in (-1, 0, 1) if f or c]
-GIRO_EN_SITIO = np.pi / 2  # rad; con el punto a más de este ángulo se gira sin avanzar
+# Con el punto perseguido a más de este ángulo se gira sin avanzar: un arco amplio se sale del camino.
+GIRO_EN_SITIO = np.pi / 4  # rad
 VELOCIDAD_DE_GIRO = 1.5  # rad/s al girar en el sitio
 
 
