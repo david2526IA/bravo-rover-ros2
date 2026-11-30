@@ -1,0 +1,789 @@
+{
+ "bloque": "desarrollo",
+ "version": "0.1.0",
+ "equipo": {
+  "sistema": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.15",
+  "numpy": "2.2.6"
+ },
+ "config": {
+  "robot": {
+   "radio_rueda": 0.033,
+   "via": 0.16,
+   "radio_cuerpo": 0.12,
+   "velocidad_rueda_maxima": 12.0,
+   "pasos_encoder": 1440
+  },
+  "errores": {
+   "radio": 0.01,
+   "via": 0.02,
+   "deslizamiento": 0.03
+  },
+  "lidar": {
+   "haces": 180,
+   "alcance": 4.0,
+   "ruido": 0.01,
+   "periodo": 5
+  },
+  "mundo": {
+   "ancho": 8.0,
+   "alto": 6.0,
+   "celda": 0.05,
+   "obstaculos": 9,
+   "lado_minimo": 0.3,
+   "lado_maximo": 1.2
+  },
+  "control": {
+   "dt": 0.1,
+   "velocidad": 0.25,
+   "anticipacion": 0.18,
+   "tolerancia_llegada": 0.1,
+   "radio_exito": 0.2,
+   "tiempo_maximo": 90.0,
+   "margen": 0.05
+  },
+  "mapa": {
+   "logodds_libre": -0.4,
+   "logodds_ocupado": 0.9,
+   "logodds_limite": 5.0,
+   "tolerancia": 1
+  },
+  "semillas": {
+   "desarrollo": 93000000,
+   "confirmatorio": 23000000
+  },
+  "diseno": {
+   "episodios_desarrollo": 5,
+   "episodios_confirmatorio": 50,
+   "objetivos_por_episodio": 6
+  },
+  "estadistica": {
+   "remuestreos": 10000,
+   "confianza": 0.95
+  }
+ },
+ "episodios": [
+  {
+   "semilla": 93000000,
+   "fuente": "verdad",
+   "objetivos": [
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.08351521339593805,
+     "tiempo_s": 7.800000000000001
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.08387898145447738,
+     "tiempo_s": 11.8
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09231076526356645,
+     "tiempo_s": 16.1
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09923021240509237,
+     "tiempo_s": 24.700000000000003
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09315141076962337,
+     "tiempo_s": 16.0
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09522948929682712,
+     "tiempo_s": 25.700000000000003
+    }
+   ],
+   "tasa_exito": 1.0,
+   "choque": false,
+   "recorrido_m": 25.051887689393716,
+   "error_lateral_medio_m": 0.008890526686387097,
+   "deriva_final_m": 2.8376940878468724,
+   "deriva_por_metro": 0.11327266523904601,
+   "mapas": {
+    "verdad": {
+     "precision": 1.0,
+     "exhaustividad": 0.981404958677686,
+     "f1": 0.9906152241918664,
+     "cobertura": 0.9988858265407846
+    },
+    "odometria": {
+     "precision": 0.23947614593077643,
+     "exhaustividad": 0.20764462809917356,
+     "f1": 0.22242730890016144,
+     "cobertura": 0.8997243886706151
+    }
+   }
+  },
+  {
+   "semilla": 93000000,
+   "fuente": "odometria",
+   "objetivos": [
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.0793575463714119,
+     "tiempo_s": 7.9
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.17869530150924956,
+     "tiempo_s": 12.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 1.9241556177013714,
+     "tiempo_s": 9.4
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 5.5320593506156825,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 4.218524269895985,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 2.5757736555760165,
+     "tiempo_s": 0.0
+    }
+   ],
+   "tasa_exito": 0.3333333333333333,
+   "choque": true,
+   "recorrido_m": 6.922271294616642,
+   "error_lateral_medio_m": 0.10149454723134942,
+   "deriva_final_m": 0.27849822222987236,
+   "deriva_por_metro": 0.040232202752073114,
+   "mapas": {
+    "verdad": {
+     "precision": 1.0,
+     "exhaustividad": 0.5805785123966942,
+     "f1": 0.734640522875817,
+     "cobertura": 0.7574033894329444
+    },
+    "odometria": {
+     "precision": 0.6302521008403361,
+     "exhaustividad": 0.22107438016528927,
+     "f1": 0.3273305732873779,
+     "cobertura": 0.7395179733771184
+    }
+   }
+  },
+  {
+   "semilla": 93000001,
+   "fuente": "verdad",
+   "objetivos": [
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.08827534423032785,
+     "tiempo_s": 31.200000000000003
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09267497961193076,
+     "tiempo_s": 18.7
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09639202008901647,
+     "tiempo_s": 11.3
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.08498418816379923,
+     "tiempo_s": 21.900000000000002
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09194304473764212,
+     "tiempo_s": 20.200000000000003
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.07740618720613753,
+     "tiempo_s": 26.700000000000003
+    }
+   ],
+   "tasa_exito": 1.0,
+   "choque": false,
+   "recorrido_m": 30.40297282135296,
+   "error_lateral_medio_m": 0.007517790918826268,
+   "deriva_final_m": 0.7630842262437122,
+   "deriva_por_metro": 0.02509900037498222,
+   "mapas": {
+    "verdad": {
+     "precision": 1.0,
+     "exhaustividad": 0.8357400722021661,
+     "f1": 0.9105211406096363,
+     "cobertura": 0.9535384615384616
+    },
+    "odometria": {
+     "precision": 0.4878048780487805,
+     "exhaustividad": 0.22563176895306858,
+     "f1": 0.308546744831842,
+     "cobertura": 0.8798153846153847
+    }
+   }
+  },
+  {
+   "semilla": 93000001,
+   "fuente": "odometria",
+   "objetivos": [
+    {
+     "exito": false,
+     "declarado": true,
+     "error_final_m": 0.2991850194081249,
+     "tiempo_s": 31.200000000000003
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 1.1668695179264976,
+     "tiempo_s": 12.600000000000001
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 1.338995165213447,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 4.926572204460172,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 1.2697703638081397,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 5.435531156069315,
+     "tiempo_s": 0.0
+    }
+   ],
+   "tasa_exito": 0.0,
+   "choque": true,
+   "recorrido_m": 10.180762485716697,
+   "error_lateral_medio_m": 0.08919594193242228,
+   "deriva_final_m": 0.24107076143998032,
+   "deriva_por_metro": 0.0236790477902019,
+   "mapas": {
+    "verdad": {
+     "precision": 1.0,
+     "exhaustividad": 0.5658844765342961,
+     "f1": 0.7227665706051873,
+     "cobertura": 0.7259076923076923
+    },
+    "odometria": {
+     "precision": 0.7545931758530183,
+     "exhaustividad": 0.3510830324909747,
+     "f1": 0.4792087565531677,
+     "cobertura": 0.7160615384615384
+    }
+   }
+  },
+  {
+   "semilla": 93000002,
+   "fuente": "verdad",
+   "objetivos": [
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.07621080360441897,
+     "tiempo_s": 19.5
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.07721451358364101,
+     "tiempo_s": 18.3
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09187530864240882,
+     "tiempo_s": 19.700000000000003
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.0981586077032439,
+     "tiempo_s": 22.0
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09215658416834696,
+     "tiempo_s": 24.900000000000002
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.08788229218814939,
+     "tiempo_s": 18.2
+    }
+   ],
+   "tasa_exito": 1.0,
+   "choque": false,
+   "recorrido_m": 29.08488264699425,
+   "error_lateral_medio_m": 0.009099084787211088,
+   "deriva_final_m": 1.3798901012771687,
+   "deriva_por_metro": 0.047443550590353586,
+   "mapas": {
+    "verdad": {
+     "precision": 1.0,
+     "exhaustividad": 0.8167372881355932,
+     "f1": 0.8991253644314868,
+     "cobertura": 0.9464200191570882
+    },
+    "odometria": {
+     "precision": 0.30632911392405066,
+     "exhaustividad": 0.11440677966101695,
+     "f1": 0.16659442645521536,
+     "cobertura": 0.9721024904214559
+    }
+   }
+  },
+  {
+   "semilla": 93000002,
+   "fuente": "odometria",
+   "objetivos": [
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 2.6812822889016785,
+     "tiempo_s": 10.200000000000001
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 1.5289977992695667,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 2.732442228079356,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 2.002362053685894,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 3.7560909865577305,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 0.4237948879300148,
+     "tiempo_s": 0.0
+    }
+   ],
+   "tasa_exito": 0.0,
+   "choque": true,
+   "recorrido_m": 2.3784706326095426,
+   "error_lateral_medio_m": 0.22402823585723053,
+   "deriva_final_m": 0.6571129100590019,
+   "deriva_por_metro": 0.27627539354482145,
+   "mapas": {
+    "verdad": {
+     "precision": 1.0,
+     "exhaustividad": 0.4396186440677966,
+     "f1": 0.6107431935246505,
+     "cobertura": 0.6846264367816092
+    },
+    "odometria": {
+     "precision": 0.3488888888888889,
+     "exhaustividad": 0.1430084745762712,
+     "f1": 0.20286373338182792,
+     "cobertura": 0.6584051724137931
+    }
+   }
+  },
+  {
+   "semilla": 93000003,
+   "fuente": "verdad",
+   "objetivos": [
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09921380629737263,
+     "tiempo_s": 11.8
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09163471270733006,
+     "tiempo_s": 8.1
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09432849839133065,
+     "tiempo_s": 19.3
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09823891238434782,
+     "tiempo_s": 26.6
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09500843060399118,
+     "tiempo_s": 26.0
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.0934630615184405,
+     "tiempo_s": 17.6
+    }
+   ],
+   "tasa_exito": 1.0,
+   "choque": false,
+   "recorrido_m": 26.415801104716337,
+   "error_lateral_medio_m": 0.008757673426922508,
+   "deriva_final_m": 2.2239130079581635,
+   "deriva_por_metro": 0.08418873988118804,
+   "mapas": {
+    "verdad": {
+     "precision": 1.0,
+     "exhaustividad": 0.9307317073170732,
+     "f1": 0.964123294593229,
+     "cobertura": 0.9878928848333035
+    },
+    "odometria": {
+     "precision": 0.3239962651727358,
+     "exhaustividad": 0.2302439024390244,
+     "f1": 0.2691907545802235,
+     "cobertura": 0.917934037096678
+    }
+   }
+  },
+  {
+   "semilla": 93000003,
+   "fuente": "odometria",
+   "objetivos": [
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.05282938530588515,
+     "tiempo_s": 11.9
+    },
+    {
+     "exito": false,
+     "declarado": true,
+     "error_final_m": 0.2142141107994334,
+     "tiempo_s": 8.3
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 4.330814877536218,
+     "tiempo_s": 1.5
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 3.8123532948562335,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 2.056016429534946,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 1.761110608660848,
+     "tiempo_s": 0.0
+    }
+   ],
+   "tasa_exito": 0.16666666666666666,
+   "choque": true,
+   "recorrido_m": 5.100743804973428,
+   "error_lateral_medio_m": 0.04470762400304774,
+   "deriva_final_m": 0.18210417590833838,
+   "deriva_por_metro": 0.03570149430574803,
+   "mapas": {
+    "verdad": {
+     "precision": 1.0,
+     "exhaustividad": 0.4682926829268293,
+     "f1": 0.637873754152824,
+     "cobertura": 0.6616568259080337
+    },
+    "odometria": {
+     "precision": 0.8828250401284109,
+     "exhaustividad": 0.3902439024390244,
+     "f1": 0.5412386985669475,
+     "cobertura": 0.6574819586091728
+    }
+   }
+  },
+  {
+   "semilla": 93000004,
+   "fuente": "verdad",
+   "objetivos": [
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.07457444845820346,
+     "tiempo_s": 25.6
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.07800824285905429,
+     "tiempo_s": 26.6
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.07912376966375179,
+     "tiempo_s": 22.3
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09060269459397721,
+     "tiempo_s": 18.5
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.07543378675590479,
+     "tiempo_s": 15.5
+    },
+    {
+     "exito": true,
+     "declarado": true,
+     "error_final_m": 0.09335774965680414,
+     "tiempo_s": 22.900000000000002
+    }
+   ],
+   "tasa_exito": 1.0,
+   "choque": false,
+   "recorrido_m": 30.737299365124972,
+   "error_lateral_medio_m": 0.007689549202820577,
+   "deriva_final_m": 6.050047076595407,
+   "deriva_por_metro": 0.1968307952083743,
+   "mapas": {
+    "verdad": {
+     "precision": 1.0,
+     "exhaustividad": 0.8921078921078921,
+     "f1": 0.9429778247096092,
+     "cobertura": 0.9614508393285371
+    },
+    "odometria": {
+     "precision": 0.3652085452695829,
+     "exhaustividad": 0.22577422577422576,
+     "f1": 0.2790425731319978,
+     "cobertura": 0.8853117505995204
+    }
+   }
+  },
+  {
+   "semilla": 93000004,
+   "fuente": "odometria",
+   "objetivos": [
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 4.341176064064684,
+     "tiempo_s": 7.4
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 3.3020019540385683,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 1.5889347628984791,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 2.5744998083159856,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 1.9977531457839428,
+     "tiempo_s": 0.0
+    },
+    {
+     "exito": false,
+     "declarado": false,
+     "error_final_m": 4.622468845307361,
+     "tiempo_s": 0.0
+    }
+   ],
+   "tasa_exito": 0.0,
+   "choque": true,
+   "recorrido_m": 1.8329552680161414,
+   "error_lateral_medio_m": 0.046424208787497145,
+   "deriva_final_m": 0.1432730514748045,
+   "deriva_por_metro": 0.07816505616630401,
+   "mapas": {
+    "verdad": {
+     "precision": 1.0,
+     "exhaustividad": 0.2967032967032967,
+     "f1": 0.4576271186440678,
+     "cobertura": 0.41247002398081534
+    },
+    "odometria": {
+     "precision": 0.782608695652174,
+     "exhaustividad": 0.17582417582417584,
+     "f1": 0.2871385842472582,
+     "cobertura": 0.38333333333333336
+    }
+   }
+  }
+ ],
+ "resumen": {
+  "verdad": {
+   "tasa_exito": {
+    "n": 5,
+    "media": 1.0,
+    "ic": [
+     1.0,
+     1.0
+    ]
+   },
+   "choque": {
+    "n": 5,
+    "media": 0.0,
+    "ic": [
+     0.0,
+     0.0
+    ]
+   },
+   "deriva_por_metro": {
+    "n": 5,
+    "media": 0.09336695025878883,
+    "ic": [
+     0.045854768362371935,
+     0.14669591722677733
+    ]
+   },
+   "error_lateral_medio_m": {
+    "n": 5,
+    "media": 0.008390925004433506,
+    "ic": [
+     0.007834470734043239,
+     0.008947379274823777
+    ]
+   },
+   "f1_mapa_verdad": {
+    "n": 5,
+    "media": 0.9414725697071654,
+    "ic": [
+     0.9124541669583712,
+     0.9715602643989634
+    ]
+   },
+   "f1_mapa_odometria": {
+    "n": 5,
+    "media": 0.24916036157988802,
+    "ic": [
+     0.20025063227956105,
+     0.2888738781015806
+    ]
+   }
+  },
+  "odometria": {
+   "tasa_exito": {
+    "n": 5,
+    "media": 0.1,
+    "ic": [
+     0.0,
+     0.2333333333333333
+    ]
+   },
+   "choque": {
+    "n": 5,
+    "media": 1.0,
+    "ic": [
+     1.0,
+     1.0
+    ]
+   },
+   "deriva_por_metro": {
+    "n": 5,
+    "media": 0.0908106389118297,
+    "ic": [
+     0.031798657388794595,
+     0.18613405691819404
+    ]
+   },
+   "error_lateral_medio_m": {
+    "n": 5,
+    "media": 0.10117011156230941,
+    "ic": [
+     0.054291921502702414,
+     0.16400069271810763
+    ]
+   },
+   "f1_mapa_verdad": {
+    "n": 5,
+    "media": 0.6327302319605094,
+    "ic": [
+     0.5412782240124083,
+     0.7105375882229665
+    ]
+   },
+   "f1_mapa_odometria": {
+    "n": 5,
+    "media": 0.36755606920731587,
+    "ic": [
+     0.26146704170911006,
+     0.4736450967055217
+    ]
+   }
+  }
+ }
+}
