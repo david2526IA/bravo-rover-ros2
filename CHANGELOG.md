@@ -1,9 +1,7 @@
 # Cambios
 
-## 0.1.0
+## 1.0.0 · Entrega digital del G11
 
-- Cinemática diferencial, odometría por encoders y robot con medidas imperfectas.
-- Mundo en rejilla, LiDAR simulado y mapa de ocupación.
-- Navegación de referencia con A* y persecución pura, y orden `evaluar`.
-- Corregidos los choques de la referencia al navegar con la pose real.
-- Protocolo en borrador, cifras de desarrollo y encargo de diseño.
+- Diseño mecánico, laboratorio de Blender y vídeo de navegación dedicados al G11.
+- Simulación cinemática y de contacto, panel de control y navegación con ROS 2 Jazzy.
+- Suite de regresión, banco de tracción, resultados por escenario y guía de reproducción.
