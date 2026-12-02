@@ -1,0 +1,57 @@
+[
+  {
+    "escenario": "taller",
+    "semilla": 11,
+    "robot": "g11",
+    "motor": "mujoco",
+    "resultados": [
+      {
+        "objetivo": [
+          6.9,
+          5.1,
+          1.57
+        ],
+        "estado_nav2": 4,
+        "exito": true,
+        "error_final_m": 0.11579831812553869,
+        "error_yaw_rad": 0.08412880238158849,
+        "contactos": 0,
+        "tiempo_sim_s": 39.3
+      },
+      {
+        "objetivo": [
+          1.75,
+          4.8,
+          3.14
+        ],
+        "estado_nav2": 4,
+        "exito": true,
+        "error_final_m": 0.09907072865263454,
+        "error_yaw_rad": 0.1573403192793439,
+        "contactos": 0,
+        "tiempo_sim_s": 25.35
+      },
+      {
+        "objetivo": [
+          1.05,
+          1.05,
+          0.0
+        ],
+        "estado_nav2": 4,
+        "exito": true,
+        "error_final_m": 0.10983535174291957,
+        "error_yaw_rad": 0.08194226370844548,
+        "contactos": 0,
+        "tiempo_sim_s": 22.4
+      }
+    ],
+    "contactos": 0,
+    "error": null,
+    "metricas_mapa": {
+      "precision": 0.9913378248315688,
+      "exhaustividad": 0.9760820045558086,
+      "f1": 0.9836507661457251,
+      "cobertura": 0.9678112834814944
+    }
+  }
+]
