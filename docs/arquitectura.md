@@ -26,6 +26,27 @@ flowchart LR
 
 Unidades SI. Ejes de ROS (REP 103): X delante, Y izquierda, ángulos antihorarios. Rejillas `[fila, columna]`, con la fila creciendo en Y.
 
-## Cómo encajará ROS 2
+## Integración ROS 2 Jazzy
 
-`modelo.Odometria` corresponde al nodo que publicará `/odom`; el barrido, a `/scan`; el mapa, a la referencia frente a SLAM Toolbox; A* y la persecución pura, a la referencia frente a Nav2. Los nodos aún no existen.
+```mermaid
+flowchart LR
+    R[Simulador cinemático] -->|/scan y odom → base_link| S[SLAM Toolbox]
+    S -->|/map y map → odom| N[Nav2]
+    R -->|/scan y /odom| N
+    N -->|/cmd_vel| R
+    M[Misión] -->|NavigateToPose| N
+    M -->|/cmd_vel durante el levantamiento| R
+    R -->|Pose de referencia y contactos| M
+    S -->|Mapa y transformada| M
+    M -->|JSON de estado e historial| W[Panel local]
+```
+
+El simulador reutiliza la odometría y el raycast de referencia. El nodo `mision_ros` publica velocidad durante el levantamiento guiado, usando el marco `map`. Cuando completa el levantamiento, Nav2 toma el mando por la acción `NavigateToPose`. Solo el evaluador utiliza la pose real simulada para puntuar la llegada. El panel inicia y cancela el supervisor como proceso independiente y lee la telemetría de las misiones.
+
+La evaluación acelerada publica su propio reloj ROS. Un gestor activa SLAM Toolbox y luego los servidores de navegación. La pista de Blender reproduce la pose real del simulador a escala, con la geometría del taller declarada en `config/escenarios.toml`.
+
+## Modelos 3D
+
+MuJoCo genera el G11 desde `config/robots3d.toml`. Su base tiene dos ruedas motrices y una bola pasiva. El banco de contacto ejecuta ensayos deterministas sin ROS. En la marcha ROS, el LiDAR se muestrea en un plano estabilizado en yaw.
+
+La trayectoria real se conserva para el evaluador y Blender. El controlador de rumbo usa el giroscopio. Nav2 recibe la odometría y el mapa de SLAM Toolbox. La simulación 2D conserva el modelo cinemático original como arranque por defecto.

@@ -21,3 +21,9 @@ La persecución pura atajaba las esquinas. Se adopta la última variante; aument
 ## 30/11/2026 · Claude — planificar sobre el mapa verdadero
 
 En esta etapa el planificador conoce el mapa real; lo único que cambia entre métodos es la pose. Aísla el efecto de la localización, y habrá que revisarlo al incorporar SLAM.
+
+## Localización en pasillos repetitivos
+
+La referencia de SLAM Toolbox perdió unos 2,3 m en el eje lateral durante dos levantamientos del escenario de pasillos. Son pasillos con geometría similar y separados aproximadamente la distancia del salto. Ambas repeticiones sin cierres de bucle eliminaron el salto. La evidencia apunta a cierres falsos entre tramos paralelos. La variante final limita `loop_search_maximum_distance` a 1,50 m y conserva el cierre de bucle y los umbrales de respuesta originales. El perfil más estricto también permitió completar las misiones, con menor F1 de paredes en el taller. [Parámetros de SLAM Toolbox](https://github.com/SteveMacenski/slam_toolbox#configuration) · [Comparación reproducible](evidencia/ros2/resumen.json)
+
+El gestor de ciclo de vida activa SLAM Toolbox antes de los servidores de navegación. En un arranque concurrente, la activación del lanzamiento de referencia quedó pendiente tras configurar el nodo. En las siete pruebas del perfil final se observó la pila activa antes de la misión. Para volver a probar la configuración anterior de SLAM, usar `--slam docs/evidencia/ros2/slam-referencia.yaml`.

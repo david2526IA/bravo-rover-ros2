@@ -1,0 +1,17 @@
+# Geometría nominal compartida por MuJoCo, CAD y Blender. Unidades SI.
+[g11]
+nombre = "Bravo Rover G11"
+radio = 0.033
+via = 0.160
+rueda_ancho = 0.018
+distancia_ejes = 0.0
+chasis_largo = 0.190
+chasis_ancho = 0.128
+bajos = 0.048
+tapa = 0.088
+altura_lidar = 0.130
+masa_chasis = 0.757
+masa_rueda = 0.110
+velocidad_rueda = 12.0
+par_rueda = 0.19
+cuentas_encoder = 1440

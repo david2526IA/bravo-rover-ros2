@@ -1,0 +1,908 @@
+{
+  "ros": "Jazzy",
+  "nav2": "1.3.14",
+  "slam_toolbox": "2.8.5",
+  "factor_tiempo": 3.0,
+  "perfiles": {
+    "referencia": [
+      {
+        "escenario": "taller",
+        "semilla": 2,
+        "resultados": [
+          {
+            "objetivo": [
+              6.9,
+              5.1,
+              1.57
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11320271334685066,
+            "error_yaw_rad": 0.0672330176866538,
+            "contactos": 0,
+            "tiempo_sim_s": 37.8
+          },
+          {
+            "objetivo": [
+              1.75,
+              4.8,
+              3.14
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.12054689894273127,
+            "error_yaw_rad": 0.16004525840045858,
+            "contactos": 0,
+            "tiempo_sim_s": 24.3
+          },
+          {
+            "objetivo": [
+              1.05,
+              1.05,
+              0.0
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.1101751412527818,
+            "error_yaw_rad": 0.14012162707126663,
+            "contactos": 0,
+            "tiempo_sim_s": 21.75
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.9940425531914894,
+          "exhaustividad": 0.9783599088838268,
+          "f1": 0.986138884397657,
+          "cobertura": 0.9693800476439486
+        },
+        "salto_maximo_m_entre_muestras": 0.07601222854212233,
+        "ejecucion": "taller-2"
+      },
+      {
+        "escenario": "taller",
+        "semilla": 11,
+        "resultados": [
+          {
+            "objetivo": [
+              6.9,
+              5.1,
+              1.57
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11573477548237365,
+            "error_yaw_rad": 0.15841704229922193,
+            "contactos": 0,
+            "tiempo_sim_s": 37.95
+          },
+          {
+            "objetivo": [
+              1.75,
+              4.8,
+              3.14
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.10097445906811328,
+            "error_yaw_rad": 0.15090180421310428,
+            "contactos": 0,
+            "tiempo_sim_s": 24.9
+          },
+          {
+            "objetivo": [
+              1.05,
+              1.05,
+              0.0
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.1263402611558751,
+            "error_yaw_rad": 0.1372912086022735,
+            "contactos": 0,
+            "tiempo_sim_s": 21.6
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.9724409448818898,
+          "exhaustividad": 0.9760820045558086,
+          "f1": 0.9742580728303694,
+          "cobertura": 0.9668235430829121
+        },
+        "salto_maximo_m_entre_muestras": 0.08078675893130292,
+        "ejecucion": "taller-11"
+      },
+      {
+        "escenario": "pasillos",
+        "semilla": 2,
+        "resultados": [],
+        "contactos": 1,
+        "error": "Levantamiento interrumpido en (5.4, 1.35), contactos: 1",
+        "metricas_mapa": {
+          "precision": 0.44087992667277726,
+          "exhaustividad": 0.30648330058939094,
+          "f1": 0.3615974941268598,
+          "cobertura": 0.4173620700006003
+        },
+        "salto_maximo_m_entre_muestras": 2.335226684787963,
+        "ejecucion": "pasillos-2"
+      },
+      {
+        "escenario": "pasillos",
+        "semilla": 11,
+        "resultados": [],
+        "contactos": 1,
+        "error": "Levantamiento interrumpido en (5.4, 1.35), contactos: 1",
+        "metricas_mapa": {
+          "precision": 0.43370165745856354,
+          "exhaustividad": 0.29862475442043224,
+          "f1": 0.353705803449017,
+          "cobertura": 0.41700186107942605
+        },
+        "salto_maximo_m_entre_muestras": 1.145845138156789,
+        "ejecucion": "pasillos-11"
+      }
+    ],
+    "sin_cierre": [
+      {
+        "escenario": "pasillos",
+        "semilla": 2,
+        "resultados": [
+          {
+            "objetivo": [
+              1.3,
+              1.1,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.12174039427565746,
+            "error_yaw_rad": 0.18915035255218182,
+            "contactos": 0,
+            "tiempo_sim_s": 57.9
+          },
+          {
+            "objetivo": [
+              7.05,
+              1.7,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.09983312532797677,
+            "error_yaw_rad": 0.12230249393272707,
+            "contactos": 0,
+            "tiempo_sim_s": 58.95
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.8633633633633634,
+          "exhaustividad": 0.8467583497053045,
+          "f1": 0.8549802404949968,
+          "cobertura": 0.9541934321906705
+        },
+        "salto_maximo_m_entre_muestras": 0.07690282030386654,
+        "ejecucion": "sin-cierres-pasillos-2"
+      },
+      {
+        "escenario": "pasillos",
+        "semilla": 11,
+        "resultados": [
+          {
+            "objetivo": [
+              1.3,
+              1.1,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11653249512938092,
+            "error_yaw_rad": 0.10284831378739145,
+            "contactos": 0,
+            "tiempo_sim_s": 59.25
+          },
+          {
+            "objetivo": [
+              7.05,
+              1.7,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.047129274733690496,
+            "error_yaw_rad": 0.09060300693730472,
+            "contactos": 0,
+            "tiempo_sim_s": 59.4
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.896,
+          "exhaustividad": 0.8487229862475442,
+          "f1": 0.8717209570481407,
+          "cobertura": 0.9556943026955634
+        },
+        "salto_maximo_m_entre_muestras": 0.07601021417770579,
+        "ejecucion": "sin-cierres-pasillos-11"
+      }
+    ],
+    "conservador": [
+      {
+        "escenario": "taller",
+        "semilla": 2,
+        "resultados": [
+          {
+            "objetivo": [
+              6.9,
+              5.1,
+              1.57
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.16430032172140466,
+            "error_yaw_rad": 0.14928720151648633,
+            "contactos": 0,
+            "tiempo_sim_s": 37.8
+          },
+          {
+            "objetivo": [
+              1.75,
+              4.8,
+              3.14
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.07141679683601868,
+            "error_yaw_rad": 0.1126725685810328,
+            "contactos": 0,
+            "tiempo_sim_s": 24.45
+          },
+          {
+            "objetivo": [
+              1.05,
+              1.05,
+              0.0
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.08704797424426287,
+            "error_yaw_rad": 0.1275931567082882,
+            "contactos": 0,
+            "tiempo_sim_s": 22.05
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.8597285067873304,
+          "exhaustividad": 0.8507972665148064,
+          "f1": 0.8552395701205459,
+          "cobertura": 0.96293068386497
+        },
+        "salto_maximo_m_entre_muestras": 0.076079456481757,
+        "ejecucion": "revision-taller-2"
+      },
+      {
+        "escenario": "taller",
+        "semilla": 11,
+        "resultados": [
+          {
+            "objetivo": [
+              6.9,
+              5.1,
+              1.57
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.14662935073984534,
+            "error_yaw_rad": 0.1538325682625672,
+            "contactos": 0,
+            "tiempo_sim_s": 38.7
+          },
+          {
+            "objetivo": [
+              1.75,
+              4.8,
+              3.14
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.07498021716173796,
+            "error_yaw_rad": 0.04859873500302703,
+            "contactos": 0,
+            "tiempo_sim_s": 24.75
+          },
+          {
+            "objetivo": [
+              1.05,
+              1.05,
+              0.0
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.08762450406325294,
+            "error_yaw_rad": 0.07094608421349191,
+            "contactos": 0,
+            "tiempo_sim_s": 22.2
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.7197392923649907,
+          "exhaustividad": 0.7608200455580866,
+          "f1": 0.7397097396653312,
+          "cobertura": 0.9539829179013422
+        },
+        "salto_maximo_m_entre_muestras": 0.07663530105608386,
+        "ejecucion": "revision-taller-11"
+      },
+      {
+        "escenario": "pasillos",
+        "semilla": 2,
+        "resultados": [
+          {
+            "objetivo": [
+              1.3,
+              1.1,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.10526277981760487,
+            "error_yaw_rad": 0.17193301124885618,
+            "contactos": 0,
+            "tiempo_sim_s": 58.65
+          },
+          {
+            "objetivo": [
+              7.05,
+              1.7,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.0828523830737567,
+            "error_yaw_rad": 0.14878326211407877,
+            "contactos": 0,
+            "tiempo_sim_s": 58.35
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.9671232876712329,
+          "exhaustividad": 0.9548133595284872,
+          "f1": 0.9609289012986358,
+          "cobertura": 0.9621180284565047
+        },
+        "salto_maximo_m_entre_muestras": 0.07601811160851313,
+        "ejecucion": "revision-pasillos-2"
+      },
+      {
+        "escenario": "pasillos",
+        "semilla": 11,
+        "resultados": [
+          {
+            "objetivo": [
+              1.3,
+              1.1,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11005787925039798,
+            "error_yaw_rad": 0.12143850757338637,
+            "contactos": 0,
+            "tiempo_sim_s": 58.65
+          },
+          {
+            "objetivo": [
+              7.05,
+              1.7,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.03894142673600649,
+            "error_yaw_rad": 0.0758504987441242,
+            "contactos": 0,
+            "tiempo_sim_s": 59.4
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.7388289676425269,
+          "exhaustividad": 0.74950884086444,
+          "f1": 0.7441305864430429,
+          "cobertura": 0.9448280002401392
+        },
+        "salto_maximo_m_entre_muestras": 0.0672182981485687,
+        "ejecucion": "revision-pasillos-11"
+      },
+      {
+        "escenario": "pasillos",
+        "semilla": 23,
+        "resultados": [
+          {
+            "objetivo": [
+              1.3,
+              1.1,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11413806387609404,
+            "error_yaw_rad": 0.08417011485740034,
+            "contactos": 0,
+            "tiempo_sim_s": 59.1
+          },
+          {
+            "objetivo": [
+              7.05,
+              1.7,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.0636948412374934,
+            "error_yaw_rad": 0.07923994188187322,
+            "contactos": 0,
+            "tiempo_sim_s": 59.55
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.8328290468986385,
+          "exhaustividad": 0.8379174852652259,
+          "f1": 0.835365517388605,
+          "cobertura": 0.9516119349222549
+        },
+        "salto_maximo_m_entre_muestras": 0.06666817531334426,
+        "ejecucion": "revision-pasillos-23"
+      }
+    ],
+    "radio_1_65_y_respuesta": [
+      {
+        "escenario": "taller",
+        "semilla": 11,
+        "resultados": [
+          {
+            "objetivo": [
+              6.9,
+              5.1,
+              1.57
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.10047126655971125,
+            "error_yaw_rad": 0.05435114558049747,
+            "contactos": 0,
+            "tiempo_sim_s": 37.95
+          },
+          {
+            "objetivo": [
+              1.75,
+              4.8,
+              3.14
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11493804508369056,
+            "error_yaw_rad": 0.14843188739582125,
+            "contactos": 0,
+            "tiempo_sim_s": 24.45
+          },
+          {
+            "objetivo": [
+              1.05,
+              1.05,
+              0.0
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.12306849474940297,
+            "error_yaw_rad": 0.12965726835126423,
+            "contactos": 0,
+            "tiempo_sim_s": 21.75
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.9545454545454546,
+          "exhaustividad": 0.9749430523917996,
+          "f1": 0.9646364368124497,
+          "cobertura": 0.9682180001162047
+        },
+        "salto_maximo_m_entre_muestras": 0.07601819005179802,
+        "ejecucion": "radio-respuesta-taller-11"
+      },
+      {
+        "escenario": "pasillos",
+        "semilla": 11,
+        "resultados": [
+          {
+            "objetivo": [
+              1.3,
+              1.1,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.10910220044057725,
+            "error_yaw_rad": 0.1677732705874364,
+            "contactos": 0,
+            "tiempo_sim_s": 58.8
+          },
+          {
+            "objetivo": [
+              7.05,
+              1.7,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.12152476927677058,
+            "error_yaw_rad": 0.06258201683847275,
+            "contactos": 0,
+            "tiempo_sim_s": 58.65
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.989167230873392,
+          "exhaustividad": 0.9852652259332023,
+          "f1": 0.9872123727022574,
+          "cobertura": 0.9640991775229634
+        },
+        "salto_maximo_m_entre_muestras": 0.07099424620240423,
+        "ejecucion": "radio-respuesta-pasillos-11"
+      }
+    ],
+    "radio_1_50": [
+      {
+        "escenario": "taller",
+        "semilla": 2,
+        "resultados": [
+          {
+            "objetivo": [
+              6.9,
+              5.1,
+              1.57
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.12469454715489574,
+            "error_yaw_rad": 0.07087637542710823,
+            "contactos": 0,
+            "tiempo_sim_s": 38.1
+          },
+          {
+            "objetivo": [
+              1.75,
+              4.8,
+              3.14
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.1073645775946877,
+            "error_yaw_rad": 0.09394957995866626,
+            "contactos": 0,
+            "tiempo_sim_s": 24.45
+          },
+          {
+            "objetivo": [
+              1.05,
+              1.05,
+              0.0
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11865367094356259,
+            "error_yaw_rad": 0.14804962088418971,
+            "contactos": 0,
+            "tiempo_sim_s": 21.6
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.9640350877192982,
+          "exhaustividad": 0.9749430523917996,
+          "f1": 0.9694583879939941,
+          "cobertura": 0.9693800476439486
+        },
+        "salto_maximo_m_entre_muestras": 0.0760124787418875,
+        "ejecucion": "radio-taller-2"
+      },
+      {
+        "escenario": "taller",
+        "semilla": 11,
+        "resultados": [
+          {
+            "objetivo": [
+              6.9,
+              5.1,
+              1.57
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.12294216241524111,
+            "error_yaw_rad": 0.1369996644798004,
+            "contactos": 0,
+            "tiempo_sim_s": 38.55
+          },
+          {
+            "objetivo": [
+              1.75,
+              4.8,
+              3.14
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11639526581809251,
+            "error_yaw_rad": 0.0027329703122469517,
+            "contactos": 0,
+            "tiempo_sim_s": 24.9
+          },
+          {
+            "objetivo": [
+              1.05,
+              1.05,
+              0.0
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.12489299659189013,
+            "error_yaw_rad": 0.1171525655975243,
+            "contactos": 0,
+            "tiempo_sim_s": 22.05
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.9552941176470588,
+          "exhaustividad": 0.9749430523917996,
+          "f1": 0.9650185764187774,
+          "cobertura": 0.9636279123816164
+        },
+        "salto_maximo_m_entre_muestras": 0.08600913497002977,
+        "ejecucion": "radio-taller-11"
+      },
+      {
+        "escenario": "taller",
+        "semilla": 23,
+        "resultados": [
+          {
+            "objetivo": [
+              6.9,
+              5.1,
+              1.57
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.17285105607292706,
+            "error_yaw_rad": 0.13754529321834852,
+            "contactos": 0,
+            "tiempo_sim_s": 39.75
+          },
+          {
+            "objetivo": [
+              1.75,
+              4.8,
+              3.14
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.06574866281605575,
+            "error_yaw_rad": 0.20103326098215568,
+            "contactos": 0,
+            "tiempo_sim_s": 24.9
+          },
+          {
+            "objetivo": [
+              1.05,
+              1.05,
+              0.0
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11763620329652075,
+            "error_yaw_rad": 0.05759491309639575,
+            "contactos": 0,
+            "tiempo_sim_s": 22.05
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.8460905349794239,
+          "exhaustividad": 0.9738041002277904,
+          "f1": 0.905466081593317,
+          "cobertura": 0.9597931555400616
+        },
+        "salto_maximo_m_entre_muestras": 0.11159098993903212,
+        "ejecucion": "radio-taller-23"
+      },
+      {
+        "escenario": "pasillos",
+        "semilla": 2,
+        "resultados": [
+          {
+            "objetivo": [
+              1.3,
+              1.1,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11999445461401344,
+            "error_yaw_rad": 0.16688888551100334,
+            "contactos": 0,
+            "tiempo_sim_s": 58.35
+          },
+          {
+            "objetivo": [
+              7.05,
+              1.7,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.06879879704012681,
+            "error_yaw_rad": 0.157113814098361,
+            "contactos": 0,
+            "tiempo_sim_s": 58.8
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.8499234303215927,
+          "exhaustividad": 0.8320235756385069,
+          "f1": 0.8408782547954934,
+          "cobertura": 0.9526325268655821
+        },
+        "salto_maximo_m_entre_muestras": 0.06995727135205376,
+        "ejecucion": "radio-pasillos-2"
+      },
+      {
+        "escenario": "pasillos",
+        "semilla": 11,
+        "resultados": [
+          {
+            "objetivo": [
+              1.3,
+              1.1,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.12555781636056285,
+            "error_yaw_rad": 0.10115669495386648,
+            "contactos": 0,
+            "tiempo_sim_s": 58.65
+          },
+          {
+            "objetivo": [
+              7.05,
+              1.7,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.12042441573959797,
+            "error_yaw_rad": 0.1676801417745084,
+            "contactos": 0,
+            "tiempo_sim_s": 58.2
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.9846449136276392,
+          "exhaustividad": 0.9793713163064833,
+          "f1": 0.982001034875695,
+          "cobertura": 0.9613976106141562
+        },
+        "salto_maximo_m_entre_muestras": 0.07456520092792429,
+        "ejecucion": "radio-pasillos-11"
+      },
+      {
+        "escenario": "pasillos",
+        "semilla": 17,
+        "resultados": [
+          {
+            "objetivo": [
+              1.3,
+              1.1,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11271180701657053,
+            "error_yaw_rad": 0.12856688305494668,
+            "contactos": 0,
+            "tiempo_sim_s": 58.65
+          },
+          {
+            "objetivo": [
+              7.05,
+              1.7,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.07636413340990021,
+            "error_yaw_rad": 0.06826954881246206,
+            "contactos": 0,
+            "tiempo_sim_s": 59.05
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.7664399092970522,
+          "exhaustividad": 0.7907662082514735,
+          "f1": 0.7784130489823183,
+          "cobertura": 0.9463889055652278
+        },
+        "salto_maximo_m_entre_muestras": 0.07690634316043103,
+        "ejecucion": "radio-pasillos-17"
+      },
+      {
+        "escenario": "pasillos",
+        "semilla": 23,
+        "resultados": [
+          {
+            "objetivo": [
+              1.3,
+              1.1,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.11739304384796626,
+            "error_yaw_rad": 0.1492905841747918,
+            "contactos": 0,
+            "tiempo_sim_s": 59.7
+          },
+          {
+            "objetivo": [
+              7.05,
+              1.7,
+              4.71
+            ],
+            "estado_nav2": 4,
+            "exito": true,
+            "error_final_m": 0.09089923006971039,
+            "error_yaw_rad": 0.11241123892373484,
+            "contactos": 0,
+            "tiempo_sim_s": 59.55
+          }
+        ],
+        "contactos": 0,
+        "error": null,
+        "metricas_mapa": {
+          "precision": 0.969038208168643,
+          "exhaustividad": 0.9675834970530451,
+          "f1": 0.968310306251061,
+          "cobertura": 0.962478237377679
+        },
+        "salto_maximo_m_entre_muestras": 0.07113892823493756,
+        "ejecucion": "radio-pasillos-23"
+      }
+    ]
+  }
+}
